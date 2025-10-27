@@ -1,0 +1,52 @@
+# -------------------------------
+# Python / Virtual Environment
+# -------------------------------
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------------
+# Ansible specific
+# -------------------------------
+.ansible/
+*.retry
+*.log
+*.cache
+
+# -------------------------------
+# System files
+# -------------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------------
+# Editor and IDE settings
+# -------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -------------------------------
+# Pre-commit / linting temp files
+# -------------------------------
+.pre-commit-config.yaml~
+.pre-commit-cache/
+.mypy_cache/
+pytest_cache/
+
+# -------------------------------
+# Shell / script execution outputs
+# -------------------------------
+*.out
+*.bak
+*.tmp
+
+# -------------------------------
+# Git related safety (Optional)
+# -------------------------------
+*.orig
